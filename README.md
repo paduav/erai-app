@@ -1,6 +1,6 @@
 # erAI 
 
-erAI is a full-stack Japanese learning app built around flashcards, spaced repetition, and long-term retention. It combines:
+erAI is a Japanese learning app built around flashcards, spaced repetition, and long-term retention. It combines:
 
 - FastAPI + SQLite for authentication, flashcard storage, deck management, study tracking, and spaced repetition
 - React + Vite for a clean, mobile-friendly study interface
